@@ -242,6 +242,10 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
   }
   .ad-box ins{display:block}
+  .ad-sticky{position:fixed; left:0; right:0; bottom:0; z-index:40; background:var(--header-bg); border-top:1px solid var(--card-border); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); padding:6px 12px calc(6px + env(safe-area-inset-bottom))}
+  .ad-sticky .ad-label{margin-bottom:4px}
+  .ad-sticky ins{display:block}
+  body{padding-bottom:120px}
 
   /* Sections */
   section.block{margin-top:34px}
@@ -342,6 +346,14 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 </header>
 
 <main>
+  <!-- AD SLOT 0 — top banner, directly under the header -->
+  <div class="ad-wrap" aria-label="Advertisement">
+    <div class="ad-label">Advertisement</div>
+    <div class="ad-box">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1437514593509841" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    </div>
+  </div>
+
   <!-- HERO -->
   <div class="hero" id="download">
     <div class="qr-glass-wrap">
@@ -454,6 +466,14 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     </div>
   </section>
 
+  <!-- AD SLOT 3 -->
+  <div class="ad-wrap" aria-label="Advertisement">
+    <div class="ad-label">Advertisement</div>
+    <div class="ad-box">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1437514593509841" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    </div>
+  </div>
+
   <!-- DONATE -->
   <section class="block" id="donate">
     <div class="legal">
@@ -473,6 +493,14 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       </div>
     </div>
   </section>
+
+  <!-- AD SLOT 4 -->
+  <div class="ad-wrap" aria-label="Advertisement">
+    <div class="ad-label">Advertisement</div>
+    <div class="ad-box">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1437514593509841" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    </div>
+  </div>
 
   <!-- PRIVACY -->
   <section class="block" id="privacy">
@@ -514,6 +542,12 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     </nav>
   </footer>
 </main>
+
+<!-- AD SLOT 5 — sticky bottom unit -->
+<div class="ad-sticky" aria-label="Advertisement">
+  <div class="ad-label">Advertisement</div>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1437514593509841" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
 
 <script>
   // === App Store links — the single source of truth ===
@@ -603,8 +637,12 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     renderQR(targets[i], i);
   }
 
-  // AdSense
+  // AdSense — one push per ad unit on the page (6 units)
   try {
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
     (window.adsbygoogle = window.adsbygoogle || []).push({});
     (window.adsbygoogle = window.adsbygoogle || []).push({});
   } catch (e) {}
